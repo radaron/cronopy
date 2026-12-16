@@ -28,7 +28,7 @@ from cronopy.session import default_session_path, delete_session, load_session, 
 app = typer.Typer(
     help="Unofficial cli for cronometer.",
     no_args_is_help=True,
-    add_completion=False,
+    add_completion=True,
 )
 console = Console()
 log = logging.getLogger("cronopy.cli")

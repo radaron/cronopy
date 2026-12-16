@@ -14,6 +14,17 @@ same API in a command line tool and a small Python library.
 uv sync
 ```
 
+### Shell completion
+
+Install shell completion for commands and options:
+
+```sh
+crono --install-completion
+```
+
+Restart your shell after installation. Use `crono --show-completion` to print the
+completion script for manual setup.
+
 ## Usage
 
 ```sh
